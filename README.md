@@ -26,10 +26,12 @@ rd = dVDS / dID    (with VGS kept constant)
 4. CIRCUIT DIAGRAM:
 
 A. Transfer Characteristics – Connect the MOSFET circuit in LTspice. VGS is varied while maintaining a constant VDS, and the corresponding ID is observed.
-<img width="1185" height="632" alt="WhatsApp Image 2026-11-26 at 10 24 54 AM" src="https://github.com/user-attachments/assets/5a9b7d35-5f26-4732-91bf-9ef26f4d9974" />
+<img width="1541" height="1017" alt="WhatsApp Image 2026-12-10 at 08 26 35" src="https://github.com/user-attachments/assets/b8f5470e-307b-4082-b784-a69a94579660" />
+
 
 B. Drain Characteristics – Connect the MOSFET circuit in LTspice. VDS is varied for different constant values of VGS, and the corresponding ID is observed.
-<img width="1191" height="643" alt="WhatsApp Image 2026-11-26 at 10 25 02 AM" src="https://github.com/user-attachments/assets/93de60ff-e87b-4046-ab6a-455a3320c527" />
+<img width="1442" height="948" alt="WhatsApp Image 2026-12-10 at 08 26 35 (1)" src="https://github.com/user-attachments/assets/3475ce25-7ced-44da-865d-05f0f18e5d3d" />
+
 
 6. PROCEDURE
 A. Transfer Characteristics
@@ -59,5 +61,7 @@ B. Drain Characteristics
 
 
 9. RESULT
+<img width="1418" height="931" alt="WhatsApp Image 2026-12-10 at 08 26 35 (2)" src="https://github.com/user-attachments/assets/74e5e76e-2b1f-42dc-a53e-887c30dd70ab" />
+
 Thus, the drain and transfer characteristics of the MOSFET were simulated using LTspice. The values of transconductance (gm) and drain resistance (rd) were determined from the respective characteristics.
 
